@@ -1,0 +1,521 @@
+{
+  "revision": "R653",
+  "platform": "Linux native",
+  "source_count": 298,
+  "changed_sources": 3,
+  "binary_sha256": "887f04764dc8ae552c7a9afc9520ee2e02cefc5c965f4c03a664dfac1a4cf5ee",
+  "binary_bytes": 180735016,
+  "regression_outside_scan": 119,
+  "historical_library_controls": 75,
+  "lineage_directed": 7,
+  "total_controls": 201,
+  "standalone_scan": false,
+  "native_remote_github_executed": false,
+  "remote_lineage_fixture": "actual PR27 pre-squash lineage + remote final commit observed on Windows",
+  "all_passed": true,
+  "counts": {
+    "patch_core": 13,
+    "plan_operations": 12,
+    "validity": 12,
+    "anchors": 5,
+    "port": 2,
+    "dirigidos-mutan-R652": 7,
+    "dirigidos-mutan-sin-fallback-R652": 7,
+    "dirigidos-mutan-apply-R652": 7,
+    "dirigidos-recovery-R652": 4,
+    "dirigidos-auto-recovery-R652": 4,
+    "recovery_idempotent": 1,
+    "dirigidos-pega-R652": 6,
+    "sabigit_documented_offline": 31,
+    "git_local_and_evidence": 8
+  },
+  "historical_cases": [
+    {
+      "family": "workflow",
+      "name": "valid-workflow",
+      "number": 1,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "missing-merge-group",
+      "number": 2,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "mutable-action",
+      "number": 3,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "short-action-sha",
+      "number": 4,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "pull-request-target",
+      "number": 5,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "excessive-permissions",
+      "number": 6,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "empty-patch-path",
+      "number": 7,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "workflow-path-traversal",
+      "number": 8,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "absolute-workflow-path",
+      "number": 9,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "duplicate-events-normalized",
+      "number": 10,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "deterministic-output",
+      "number": 11,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "invalid-action-reference",
+      "number": 12,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "empty-events",
+      "number": 13,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "unicode-patch-path",
+      "number": 14,
+      "passed": true
+    },
+    {
+      "family": "workflow",
+      "name": "idempotent-regeneration",
+      "number": 15,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "known-safe-file",
+      "number": 1,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "single-github-token",
+      "number": 2,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "multiple-github-tokens",
+      "number": 3,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "prefix-without-token",
+      "number": 4,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "split-token-lines",
+      "number": 5,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "token-inside-comment",
+      "number": 6,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "token-inside-json",
+      "number": 7,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "empty-file",
+      "number": 8,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "missing-input-file",
+      "number": 9,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "unsafe-workflow",
+      "number": 10,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "safe-workflow",
+      "number": 11,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "deterministic-finding-hash",
+      "number": 12,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "duplicate-input-path",
+      "number": 13,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "large-safe-text",
+      "number": 14,
+      "passed": true
+    },
+    {
+      "family": "security",
+      "name": "unicode-lookalike-prefix",
+      "number": 15,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "valid-release-plan",
+      "number": 1,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "missing-certificate",
+      "number": 2,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "missing-manifest",
+      "number": 3,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "empty-certificates",
+      "number": 4,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "empty-manifests",
+      "number": 5,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "duplicate-asset-names",
+      "number": 6,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "heavy-evidence-without-digest",
+      "number": 7,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "short-heavy-digest",
+      "number": 8,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "empty-tag",
+      "number": 9,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "invalid-release-commit",
+      "number": 10,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "deterministic-evidence-hash",
+      "number": 11,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "certificate-mutation-detected",
+      "number": 12,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "empty-certificate-file",
+      "number": 13,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "same-path-repeated",
+      "number": 14,
+      "passed": true
+    },
+    {
+      "family": "release",
+      "name": "unicode-asset-name",
+      "number": 15,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "clean-integration",
+      "number": 1,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "content-conflict",
+      "number": 2,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "invalid-base-sha",
+      "number": 3,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "invalid-head-sha",
+      "number": 4,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "missing-head-commit",
+      "number": 5,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "missing-repository",
+      "number": 6,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "missing-verification-document",
+      "number": 7,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "same-commit",
+      "number": 8,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "deterministic-evidence",
+      "number": 9,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "delete-edit-conflict",
+      "number": 10,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "rename-edit-behavior",
+      "number": 11,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "foreign-commit",
+      "number": 12,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "dirty-repository-isolated",
+      "number": 13,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "source-repository-unchanged",
+      "number": 14,
+      "passed": true
+    },
+    {
+      "family": "integration",
+      "name": "uppercase-sha-normalization",
+      "number": 15,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "valid-revert",
+      "number": 1,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "fake-expected-tree",
+      "number": 2,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "invalid-base-sha",
+      "number": 3,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "invalid-target-sha",
+      "number": 4,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "missing-target-commit",
+      "number": 5,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "missing-repository",
+      "number": 6,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "missing-verification-document",
+      "number": 7,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "empty-operation-id",
+      "number": 8,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "empty-repository-name",
+      "number": 9,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "deterministic-evidence",
+      "number": 10,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "dirty-repository-isolated",
+      "number": 11,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "root-commit-revert",
+      "number": 12,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "uppercase-tree-hash",
+      "number": 13,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "oversized-tree-hash",
+      "number": 14,
+      "passed": true
+    },
+    {
+      "family": "revert",
+      "name": "source-repository-unchanged",
+      "number": 15,
+      "passed": true
+    }
+  ],
+  "lineage_cases": [
+    {
+      "case": "positive",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "case": "idempotent",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "case": "wrong-patch",
+      "returncode": 70,
+      "expected": 70
+    },
+    {
+      "case": "wrong-proof",
+      "returncode": 70,
+      "expected": 70
+    },
+    {
+      "case": "wrong-history",
+      "returncode": 70,
+      "expected": 70
+    },
+    {
+      "case": "wrong-summary",
+      "returncode": 70,
+      "expected": 70
+    },
+    {
+      "case": "missing-proof",
+      "returncode": 70,
+      "expected": 70
+    }
+  ]
+}

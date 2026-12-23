@@ -9,3 +9,6 @@ Registro de la segunda campaña en ramas derivadas, sin modificar main, las 55 r
 - R653 Windows candidata: 119/119 controles dirigidos fuera de SCAN, 75/75 históricos, 7/7 pruebas específicas de linaje. SCAN no se ha repetido; Linux nativo pendiente de verificación de la misma delta en el momento de este índice. No se publica código de producción, credenciales, diarios privados ni ejecutables.
 
 Las pruebas históricas de HTTP 429/5xx reales, ruleset real, merge_group y webhook real figuraban pendientes; no se declaran realizadas por esta campaña.
+
+## Cierre posterior de Linux nativo (R653)
+Mismas 298 fuentes, tres cambios de Sabigit. 119/119 regresiones fuera de SCAN, 75/75 históricos y 7/7 específicos de linaje en Linux (201/201). Windows también 201/201, total 402 controles locales R653. La publicación externa real se hizo desde Windows con la GitHub App instalada; en Linux se contrastó el linaje real recuperado y la misma lógica sin repetir las publicaciones. No se repitió SCAN. El binario R653 está publicado en el REPO autorizado de Windows y la custodia Linux; R652 se conserva. El bundle de evidencia publicado se recuperó desde GitHub con bytes idénticos y verificación positiva.
