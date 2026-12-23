@@ -18,3 +18,6 @@ Contratos comprobados:
 - segunda ejecución idempotente;
 - compilación y tests del proyecto;
 - journal local con evidencia.
+
+## Segunda campaña R652 — publicación aislada
+Control sintético: prueba de publicación de una rama, conservando el histórico y main.
