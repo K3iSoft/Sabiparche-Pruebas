@@ -1,0 +1,103 @@
+{
+  "campaign": "segunda-R652",
+  "version": "R652",
+  "scope": "reconstructed historical library controls, local synthetic fixture; publication uses sb",
+  "historical_branch": "prueba/github-evidencias-release",
+  "historical_commit": "ad5aabbc7117ac97ce79569ea5ee1e0c0b93259c",
+  "binary_sha256": "9634cdbc32945f47d99f9a90cfac0e3c9c859b13b4a76bfa524f570db33bdbe7",
+  "harness_sha256": "a794ab1ec54fd527bda624144ce363b0746a2ebe293fac8645d88e750f8cafd9",
+  "count": 15,
+  "passed": 15,
+  "cases": [
+    {
+      "number": 1,
+      "name": "valid-release-plan",
+      "expected": "Calcula hashes reales de certificado y manifest.",
+      "passed": true
+    },
+    {
+      "number": 2,
+      "name": "missing-certificate",
+      "expected": "Rechaza certificado inexistente.",
+      "passed": true
+    },
+    {
+      "number": 3,
+      "name": "missing-manifest",
+      "expected": "Rechaza manifest inexistente.",
+      "passed": true
+    },
+    {
+      "number": 4,
+      "name": "empty-certificates",
+      "expected": "Exige al menos un certificado.",
+      "passed": true
+    },
+    {
+      "number": 5,
+      "name": "empty-manifests",
+      "expected": "Exige al menos un manifest.",
+      "passed": true
+    },
+    {
+      "number": 6,
+      "name": "duplicate-asset-names",
+      "expected": "Rechaza nombres de assets duplicados.",
+      "passed": true
+    },
+    {
+      "number": 7,
+      "name": "heavy-evidence-without-digest",
+      "expected": "Rechaza evidencia pesada sin digest.",
+      "passed": true
+    },
+    {
+      "number": 8,
+      "name": "short-heavy-digest",
+      "expected": "Rechaza digest SHA-256 corto.",
+      "passed": true
+    },
+    {
+      "number": 9,
+      "name": "empty-tag",
+      "expected": "Rechaza etiqueta vacia.",
+      "passed": true
+    },
+    {
+      "number": 10,
+      "name": "invalid-release-commit",
+      "expected": "Rechaza commit malformado.",
+      "passed": true
+    },
+    {
+      "number": 11,
+      "name": "deterministic-evidence-hash",
+      "expected": "Produce el mismo evidence_hash.",
+      "passed": true
+    },
+    {
+      "number": 12,
+      "name": "certificate-mutation-detected",
+      "expected": "Actualiza el digest tras modificar el archivo.",
+      "passed": true
+    },
+    {
+      "number": 13,
+      "name": "empty-certificate-file",
+      "expected": "Rechaza o trata explicitamente un certificado vacio.",
+      "passed": true
+    },
+    {
+      "number": 14,
+      "name": "same-path-repeated",
+      "expected": "Rechaza el mismo asset repetido.",
+      "passed": true
+    },
+    {
+      "number": 15,
+      "name": "unicode-asset-name",
+      "expected": "Procesa un nombre Unicode seguro.",
+      "passed": true
+    }
+  ]
+}
