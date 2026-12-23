@@ -1,5 +1,5 @@
 pub fn mensaje() -> &'static str {
-    "Sabiparche: proyecto público de pruebas operativo"
+    "Sabiparche: segunda campana R652 operativa"
 }
 
 fn main() {
@@ -12,9 +12,6 @@ mod tests {
 
     #[test]
     fn devuelve_el_mensaje_oficial() {
-        assert_eq!(
-            mensaje(),
-            "Sabiparche: proyecto público de pruebas operativo"
-        );
+        assert_eq!(mensaje(), "Sabiparche: segunda campana R652 operativa");
     }
 }
