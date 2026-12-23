@@ -1,0 +1,103 @@
+{
+  "campaign": "segunda-R652",
+  "version": "R652",
+  "scope": "reconstructed historical library controls, local synthetic fixture; publication uses sb",
+  "historical_branch": "prueba/github-integracion-sintetica",
+  "historical_commit": "4f34b3a28d30c008d42654616ea3bc6923aa98de",
+  "binary_sha256": "9634cdbc32945f47d99f9a90cfac0e3c9c859b13b4a76bfa524f570db33bdbe7",
+  "harness_sha256": "a794ab1ec54fd527bda624144ce363b0746a2ebe293fac8645d88e750f8cafd9",
+  "count": 15,
+  "passed": 15,
+  "cases": [
+    {
+      "number": 1,
+      "name": "clean-integration",
+      "expected": "Acepta cambios compatibles.",
+      "passed": true
+    },
+    {
+      "number": 2,
+      "name": "content-conflict",
+      "expected": "Rechaza conflicto de contenido.",
+      "passed": true
+    },
+    {
+      "number": 3,
+      "name": "invalid-base-sha",
+      "expected": "Rechaza SHA base malformado.",
+      "passed": true
+    },
+    {
+      "number": 4,
+      "name": "invalid-head-sha",
+      "expected": "Rechaza SHA head malformado.",
+      "passed": true
+    },
+    {
+      "number": 5,
+      "name": "missing-head-commit",
+      "expected": "Rechaza commit inexistente.",
+      "passed": true
+    },
+    {
+      "number": 6,
+      "name": "missing-repository",
+      "expected": "Rechaza repositorio inexistente.",
+      "passed": true
+    },
+    {
+      "number": 7,
+      "name": "missing-verification-document",
+      "expected": "Rechaza documento inexistente.",
+      "passed": true
+    },
+    {
+      "number": 8,
+      "name": "same-commit",
+      "expected": "Integra un commit consigo mismo.",
+      "passed": true
+    },
+    {
+      "number": 9,
+      "name": "deterministic-evidence",
+      "expected": "Produce el mismo evidence_hash.",
+      "passed": true
+    },
+    {
+      "number": 10,
+      "name": "delete-edit-conflict",
+      "expected": "Rechaza borrar contra editar.",
+      "passed": true
+    },
+    {
+      "number": 11,
+      "name": "rename-edit-behavior",
+      "expected": "Devuelve un resultado definido para renombrar contra editar.",
+      "passed": true
+    },
+    {
+      "number": 12,
+      "name": "foreign-commit",
+      "expected": "Rechaza commit de otro repositorio.",
+      "passed": true
+    },
+    {
+      "number": 13,
+      "name": "dirty-repository-isolated",
+      "expected": "Ignora archivos no rastreados.",
+      "passed": true
+    },
+    {
+      "number": 14,
+      "name": "source-repository-unchanged",
+      "expected": "No modifica el repositorio fuente.",
+      "passed": true
+    },
+    {
+      "number": 15,
+      "name": "uppercase-sha-normalization",
+      "expected": "Normaliza SHAs en mayusculas.",
+      "passed": true
+    }
+  ]
+}
