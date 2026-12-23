@@ -1,0 +1,103 @@
+{
+  "campaign": "segunda-R652",
+  "version": "R652",
+  "scope": "reconstructed historical library controls, local synthetic fixture; publication uses sb",
+  "historical_branch": "prueba/github-auditoria-seguridad",
+  "historical_commit": "4c881087a523f91b61240bade8505978974108ed",
+  "binary_sha256": "9634cdbc32945f47d99f9a90cfac0e3c9c859b13b4a76bfa524f570db33bdbe7",
+  "harness_sha256": "a794ab1ec54fd527bda624144ce363b0746a2ebe293fac8645d88e750f8cafd9",
+  "count": 15,
+  "passed": 15,
+  "cases": [
+    {
+      "number": 1,
+      "name": "known-safe-file",
+      "expected": "Acepta un archivo limpio.",
+      "passed": true
+    },
+    {
+      "number": 2,
+      "name": "single-github-token",
+      "expected": "Detecta y redacta un token GitHub.",
+      "passed": true
+    },
+    {
+      "number": 3,
+      "name": "multiple-github-tokens",
+      "expected": "Informa de dos secretos distintos.",
+      "passed": true
+    },
+    {
+      "number": 4,
+      "name": "prefix-without-token",
+      "expected": "No marca un prefijo aislado.",
+      "passed": true
+    },
+    {
+      "number": 5,
+      "name": "split-token-lines",
+      "expected": "No concatena lineas arbitrariamente.",
+      "passed": true
+    },
+    {
+      "number": 6,
+      "name": "token-inside-comment",
+      "expected": "Detecta secretos en comentarios.",
+      "passed": true
+    },
+    {
+      "number": 7,
+      "name": "token-inside-json",
+      "expected": "Detecta secretos en JSON.",
+      "passed": true
+    },
+    {
+      "number": 8,
+      "name": "empty-file",
+      "expected": "No produce falsos positivos en archivo vacio.",
+      "passed": true
+    },
+    {
+      "number": 9,
+      "name": "missing-input-file",
+      "expected": "Rechaza una ruta inexistente.",
+      "passed": true
+    },
+    {
+      "number": 10,
+      "name": "unsafe-workflow",
+      "expected": "Detecta permisos globales, Action mutable y pull_request_target.",
+      "passed": true
+    },
+    {
+      "number": 11,
+      "name": "safe-workflow",
+      "expected": "Acepta un workflow con permisos minimos.",
+      "passed": true
+    },
+    {
+      "number": 12,
+      "name": "deterministic-finding-hash",
+      "expected": "Produce el mismo hash para el mismo hallazgo.",
+      "passed": true
+    },
+    {
+      "number": 13,
+      "name": "duplicate-input-path",
+      "expected": "No duplica hallazgos por una ruta repetida.",
+      "passed": true
+    },
+    {
+      "number": 14,
+      "name": "large-safe-text",
+      "expected": "Procesa texto grande sin falsos positivos.",
+      "passed": true
+    },
+    {
+      "number": 15,
+      "name": "unicode-lookalike-prefix",
+      "expected": "No confunde un caracter Unicode parecido con h.",
+      "passed": true
+    }
+  ]
+}
