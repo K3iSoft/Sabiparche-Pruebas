@@ -1,0 +1,7 @@
+{
+  "bundle_hash": "5047e079e1854dcafef36447c2f436da5f7e0e123e4077988d057da2d270d8c9",
+  "bundle_sha256": "65b7c66d016c796bb802f9579eea8f10dd9ad31d7da43c79b54da89ad98b2390",
+  "verified": true,
+  "tamper_exit": 70,
+  "scope": "synthetic fixture with actual observed Git tree"
+}

@@ -1,0 +1,8 @@
+{
+  "same_pr": true,
+  "same_check": true,
+  "same_final": true,
+  "journal_identical": true,
+  "lineage_identical": true,
+  "rollback_attempt_rejected": true
+}

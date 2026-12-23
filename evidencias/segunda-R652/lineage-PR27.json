@@ -1,0 +1,70 @@
+{
+  "operation_id": "R652-segunda-publicacion-fixture",
+  "publication_operation_id": "08091446-cb82-4d9d-8edd-b66f505b7d4d",
+  "patch_hash": "5d4708e48cc2d1dbe45dedbb461e6b45ed6ccd7650063290687dae117bfbe3a9",
+  "manifest_hash": "7cb48b10d9f65757cedf8824df7031e567ce4b659e34130133f5ac20254f893c",
+  "certificate_hash": "904717f9dc1ab0f23a4fb9024bf0c0b85b8c5c8cd9ec8f2e55446b0e80cf4aa3",
+  "base_commit": "665b22ff90daa11a163a8d99650a57a81a4de045",
+  "base_tree": "efefc60fd381fd40f11d22cfc7e9e44bb18856c1",
+  "result_commit": "b34b36fbbde36601daa406872ba386da7f735f46",
+  "result_tree": "2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1",
+  "pull_request_number": 27,
+  "merge_group_sha": null,
+  "final_commit": "e2fc0a5f04816cc3cf23c957497b48894999af6b",
+  "final_tree": "2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1",
+  "state": "final",
+  "updated_at": "2026-12-23T23:28:18.995714500Z",
+  "transitions": [
+    {
+      "from": "local_verified",
+      "to": "local_verified",
+      "at": "2026-12-23T23:21:25.654532200Z",
+      "reason": "artefactos causales copiados y hashes recalculados localmente",
+      "commit": "b34b36fbbde36601daa406872ba386da7f735f46",
+      "tree": "2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1",
+      "evidence_hash": "9a7471d5368423656fc424a62c8cf3f62e3467dc67ad987b607ed48241a5f94c"
+    },
+    {
+      "from": "local_verified",
+      "to": "remote_published",
+      "at": "2026-12-23T23:21:25.660559300Z",
+      "reason": "commit y árbol confirmados mediante Git",
+      "commit": "b34b36fbbde36601daa406872ba386da7f735f46",
+      "tree": "2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1",
+      "evidence_hash": "301e3b60cd23261089447586dc51bd01efaed81583514200095cf25f5530c796"
+    },
+    {
+      "from": "remote_published",
+      "to": "ci_pending",
+      "at": "2026-12-23T23:21:26.218234900Z",
+      "reason": "Pull Request creada y GitHub Actions pendiente",
+      "commit": "b34b36fbbde36601daa406872ba386da7f735f46",
+      "tree": "2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1",
+      "evidence_hash": "9117561d0844d459d8b7b82270969da4581b533ac394f831d2eb8b5172df3750"
+    },
+    {
+      "from": "ci_pending",
+      "to": "final",
+      "at": "2026-12-23T23:21:39.865316700Z",
+      "reason": "GitHub Actions, rulesets, commit y árbol confirmados",
+      "commit": "b34b36fbbde36601daa406872ba386da7f735f46",
+      "tree": "2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1",
+      "evidence_hash": "1728ab2bf864ddd4eee024de4d8df899d6b1eb6db5d498611f2f83939ea532d6"
+    },
+    {
+      "from": "final",
+      "to": "final",
+      "at": "2026-12-23T23:28:18.995714500Z",
+      "reason": "Pull Request fusionada; equivalencia de árbol completo confirmada mediante GitHub; equivalence_evidence=711756848039ddcd9c08a540382397df8f5966846177d21216a82a17035c7f0e",
+      "commit": "e2fc0a5f04816cc3cf23c957497b48894999af6b",
+      "tree": "2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1",
+      "evidence_hash": "118d8314b7e64f03add7eb822f9d6384aef95c1a52c9aa7245aa9865516bb569",
+      "final_identity_evidence": {
+        "certified_patch_hash": "5d4708e48cc2d1dbe45dedbb461e6b45ed6ccd7650063290687dae117bfbe3a9",
+        "final_patch_hash": "5d4708e48cc2d1dbe45dedbb461e6b45ed6ccd7650063290687dae117bfbe3a9",
+        "source": "GitHub commit_tree confirmó el mismo árbol completo 2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1 para b34b36fbbde36601daa406872ba386da7f735f46 y e2fc0a5f04816cc3cf23c957497b48894999af6b; base 665b22ff90daa11a163a8d99650a57a81a4de045"
+      }
+    }
+  ],
+  "replay_inputs": null
+}

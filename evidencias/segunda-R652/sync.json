@@ -1,0 +1,15 @@
+{
+  "branch": "auditoria-real/segunda-R652/sync",
+  "positive": true,
+  "first": "bf7c22871290557ca83cd1e3aa27ff19a9c2fbbb",
+  "second": "7a0167756bbafc186d6b39a644f947d103185e82",
+  "third": "d3d704416cc8deb81a9079ba6eea055a719b93b3",
+  "validation_reject_exit": 70,
+  "validation_reject_preserved": true,
+  "race_exit": 70,
+  "race_preserved": true,
+  "stale_push_exit": 1,
+  "remote_unchanged_after_stale": true,
+  "observed_remote": "d3d704416cc8deb81a9079ba6eea055a719b93b3",
+  "untouched_sentinel_sha256": "4917209C3FD885225517F7C1FCB07B363C2896CA38A2A472CBADF85695C050E1"
+}

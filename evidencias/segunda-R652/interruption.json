@@ -1,0 +1,16 @@
+{
+  "interrupted_state": "publish_confirmed",
+  "first_exit": 1,
+  "resume_exit": 0,
+  "remote_commit": "909f22bd2616270f10eb9ddad8abf77030969eb9",
+  "operation_id": "0faf7d0b-4a44-478b-9a48-66b497cb3c54",
+  "branch": "prueba/segunda-R652/reanudacion-interrumpida",
+  "pr": 28,
+  "check": 159036140747,
+  "same_commit": true,
+  "final": "final",
+  "remote_confirmed": true,
+  "repeat_exit": 0,
+  "same_pr": true,
+  "same_check": true
+}

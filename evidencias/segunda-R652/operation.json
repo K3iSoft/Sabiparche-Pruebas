@@ -1,0 +1,8 @@
+{
+  "operation_id": "R652-segunda-bridge-observed",
+  "result": "SyntheticFixtureObserved",
+  "reason": "GitHub PR27 squash actual tree checked independently; synthetic evidence bridge, not production certificate",
+  "certified_tree_hash": "2e356eef3803fbe1bc7b4c6a76e58932bce9ccb1",
+  "source_commit": "b34b36fbbde36601daa406872ba386da7f735f46",
+  "final_commit": "e2fc0a5f04816cc3cf23c957497b48894999af6b"
+}

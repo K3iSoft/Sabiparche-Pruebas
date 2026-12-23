@@ -1,0 +1,326 @@
+{
+  "checked_at": "2026-12-23T23:33:47.3626465Z",
+  "historical_refs": 55,
+  "historic_refs_unchanged": true,
+  "new_refs": [
+    {
+      "sha": "d3d704416cc8deb81a9079ba6eea055a719b93b3",
+      "branch": "auditoria-real/segunda-R652/sync"
+    },
+    {
+      "sha": "e2fc0a5f04816cc3cf23c957497b48894999af6b",
+      "branch": "prueba/segunda-R652/bootstrap"
+    },
+    {
+      "sha": "b34b36fbbde36601daa406872ba386da7f735f46",
+      "branch": "prueba/segunda-R652/cambios-proyecto-real"
+    },
+    {
+      "sha": "613b60e86e1c93beb6e7332b03c1f0e8014c6ea9",
+      "branch": "prueba/segunda-R652/github-auditoria-seguridad"
+    },
+    {
+      "sha": "7640e0b284858cbe9578d06a7650868c94985828",
+      "branch": "prueba/segunda-R652/github-evidencias-release"
+    },
+    {
+      "sha": "0fd3e2e88098c54b92893028b0e5e8e8a61d7d70",
+      "branch": "prueba/segunda-R652/github-integracion-sintetica"
+    },
+    {
+      "sha": "9578a3ef6412311ae83822df0147e476d083a6ca",
+      "branch": "prueba/segunda-R652/github-revert-verificado"
+    },
+    {
+      "sha": "b6eb248bd55c23ddf1315cdf2e6c7e53874df32d",
+      "branch": "prueba/segunda-R652/github-workflow-causal"
+    },
+    {
+      "sha": "4201f434d9785d5468f20baa494f606805958abe",
+      "branch": "prueba/segunda-R652/publicacion-nueva-ancla"
+    },
+    {
+      "sha": "909f22bd2616270f10eb9ddad8abf77030969eb9",
+      "branch": "prueba/segunda-R652/reanudacion-interrumpida"
+    }
+  ],
+  "families": [
+    {
+      "family": "auditoria-seguridad",
+      "branch": "prueba/segunda-R652/github-auditoria-seguridad",
+      "sha": "613b60e86e1c93beb6e7332b03c1f0e8014c6ea9",
+      "count": 15,
+      "passed": 15
+    },
+    {
+      "family": "evidencias-release",
+      "branch": "prueba/segunda-R652/github-evidencias-release",
+      "sha": "7640e0b284858cbe9578d06a7650868c94985828",
+      "count": 15,
+      "passed": 15
+    },
+    {
+      "family": "integracion-sintetica",
+      "branch": "prueba/segunda-R652/github-integracion-sintetica",
+      "sha": "0fd3e2e88098c54b92893028b0e5e8e8a61d7d70",
+      "count": 15,
+      "passed": 15
+    },
+    {
+      "family": "revert-verificado",
+      "branch": "prueba/segunda-R652/github-revert-verificado",
+      "sha": "9578a3ef6412311ae83822df0147e476d083a6ca",
+      "count": 15,
+      "passed": 15
+    },
+    {
+      "family": "workflow-causal",
+      "branch": "prueba/segunda-R652/github-workflow-causal",
+      "sha": "b6eb248bd55c23ddf1315cdf2e6c7e53874df32d",
+      "count": 15,
+      "passed": 15
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 27,
+      "state": "closed",
+      "merged": true,
+      "head": "b34b36fbbde36601daa406872ba386da7f735f46",
+      "base": "prueba/segunda-R652/bootstrap",
+      "merge_commit": "e2fc0a5f04816cc3cf23c957497b48894999af6b",
+      "url": "https://github.com/K3iSoft/Sabiparche-Pruebas/pull/27"
+    },
+    {
+      "number": 28,
+      "state": "open",
+      "merged": false,
+      "head": "909f22bd2616270f10eb9ddad8abf77030969eb9",
+      "base": "prueba/segunda-R652/bootstrap",
+      "merge_commit": "c6a1f888a56d9a2161de436b9acf35c46dc4d4a7",
+      "url": "https://github.com/K3iSoft/Sabiparche-Pruebas/pull/28"
+    }
+  ],
+  "ci_runs": [
+    {
+      "branch": "auditoria-real/segunda-R652/sync",
+      "sha": "d3d704416cc8deb81a9079ba6eea055a719b93b3",
+      "runs": [
+        {
+          "id": 51463459282,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "d3d704416cc8deb81a9079ba6eea055a719b93b3",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463459282",
+          "created_at": "2026-12-23T23:27:11Z"
+        },
+        {
+          "id": 51463440912,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "7a0167756bbafc186d6b39a644f947d103185e82",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463440912",
+          "created_at": "2026-12-23T23:27:04Z"
+        },
+        {
+          "id": 51463422231,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "bf7c22871290557ca83cd1e3aa27ff19a9c2fbbb",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463422231",
+          "created_at": "2026-12-23T23:26:57Z"
+        },
+        {
+          "id": 51463414755,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "665b22ff90daa11a163a8d99650a57a81a4de045",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463414755",
+          "created_at": "2026-12-23T23:26:54Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/bootstrap",
+      "sha": "e2fc0a5f04816cc3cf23c957497b48894999af6b",
+      "runs": [
+        {
+          "id": 51462706414,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "e2fc0a5f04816cc3cf23c957497b48894999af6b",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51462706414",
+          "created_at": "2026-12-23T23:22:37Z"
+        },
+        {
+          "id": 51461985149,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "665b22ff90daa11a163a8d99650a57a81a4de045",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51461985149",
+          "created_at": "2026-12-23T23:18:21Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/cambios-proyecto-real",
+      "sha": "b34b36fbbde36601daa406872ba386da7f735f46",
+      "runs": [
+        {
+          "id": 51462494673,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "b34b36fbbde36601daa406872ba386da7f735f46",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51462494673",
+          "created_at": "2026-12-23T23:21:21Z"
+        },
+        {
+          "id": 51462484068,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "b34b36fbbde36601daa406872ba386da7f735f46",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51462484068",
+          "created_at": "2026-12-23T23:21:17Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/github-auditoria-seguridad",
+      "sha": "613b60e86e1c93beb6e7332b03c1f0e8014c6ea9",
+      "runs": [
+        {
+          "id": 51463131145,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "613b60e86e1c93beb6e7332b03c1f0e8014c6ea9",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463131145",
+          "created_at": "2026-12-23T23:25:12Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/github-evidencias-release",
+      "sha": "7640e0b284858cbe9578d06a7650868c94985828",
+      "runs": [
+        {
+          "id": 51463160682,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "7640e0b284858cbe9578d06a7650868c94985828",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463160682",
+          "created_at": "2026-12-23T23:25:22Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/github-integracion-sintetica",
+      "sha": "0fd3e2e88098c54b92893028b0e5e8e8a61d7d70",
+      "runs": [
+        {
+          "id": 51463189785,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "0fd3e2e88098c54b92893028b0e5e8e8a61d7d70",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463189785",
+          "created_at": "2026-12-23T23:25:32Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/github-revert-verificado",
+      "sha": "9578a3ef6412311ae83822df0147e476d083a6ca",
+      "runs": [
+        {
+          "id": 51463221543,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "9578a3ef6412311ae83822df0147e476d083a6ca",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463221543",
+          "created_at": "2026-12-23T23:25:44Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/github-workflow-causal",
+      "sha": "b6eb248bd55c23ddf1315cdf2e6c7e53874df32d",
+      "runs": [
+        {
+          "id": 51463251251,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "b6eb248bd55c23ddf1315cdf2e6c7e53874df32d",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463251251",
+          "created_at": "2026-12-23T23:25:54Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/publicacion-nueva-ancla",
+      "sha": "4201f434d9785d5468f20baa494f606805958abe",
+      "runs": [
+        {
+          "id": 51462199849,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "4201f434d9785d5468f20baa494f606805958abe",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51462199849",
+          "created_at": "2026-12-23T23:19:40Z"
+        }
+      ]
+    },
+    {
+      "branch": "prueba/segunda-R652/reanudacion-interrumpida",
+      "sha": "909f22bd2616270f10eb9ddad8abf77030969eb9",
+      "runs": [
+        {
+          "id": 51463970565,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "909f22bd2616270f10eb9ddad8abf77030969eb9",
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463970565",
+          "created_at": "2026-12-23T23:30:22Z"
+        },
+        {
+          "id": 51463944865,
+          "name": "Proyecto público de pruebas",
+          "head_sha": "909f22bd2616270f10eb9ddad8abf77030969eb9",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/K3iSoft/Sabiparche-Pruebas/actions/runs/51463944865",
+          "created_at": "2026-12-23T23:30:14Z"
+        }
+      ]
+    }
+  ]
+}

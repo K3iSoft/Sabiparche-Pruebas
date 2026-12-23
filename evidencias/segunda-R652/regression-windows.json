@@ -1,0 +1,25 @@
+{
+  "revision": "R653",
+  "binary_sha256": "68a98bff6109bbba12009b7922aee0d2822ad34a9f6cc77aa7e0f56876dec11f",
+  "binary_bytes": 104285696,
+  "platform": "win32",
+  "counts": {
+    "patch_core": 13,
+    "plan_operations": 12,
+    "validity": 12,
+    "anchors": 5,
+    "port": 2,
+    "dirigidos-mutan-R652": 7,
+    "dirigidos-mutan-sin-fallback-R652": 7,
+    "dirigidos-mutan-apply-R652": 7,
+    "dirigidos-recovery-R652": 4,
+    "dirigidos-auto-recovery-R652": 4,
+    "recovery_idempotent": 1,
+    "dirigidos-pega-R652": 6,
+    "sabigit_documented_offline": 31,
+    "git_local_and_evidence": 8
+  },
+  "total_directed": 119,
+  "no_standalone_scan": true,
+  "pass": true
+}

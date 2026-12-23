@@ -1,0 +1,7 @@
+{
+  "cross_identity_exit": 70,
+  "config_unchanged": true,
+  "journal_tamper_exit": 70,
+  "target": "K3iSoft/Sabiparche-Pruebas",
+  "scope": "local negative controls; no access to the production remote"
+}
