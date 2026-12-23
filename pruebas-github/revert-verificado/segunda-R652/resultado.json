@@ -1,0 +1,103 @@
+{
+  "campaign": "segunda-R652",
+  "version": "R652",
+  "scope": "reconstructed historical library controls, local synthetic fixture; publication uses sb",
+  "historical_branch": "prueba/github-revert-verificado",
+  "historical_commit": "9e6d69a37c233815dfade400f5d7cb1a430f2af9",
+  "binary_sha256": "9634cdbc32945f47d99f9a90cfac0e3c9c859b13b4a76bfa524f570db33bdbe7",
+  "harness_sha256": "a794ab1ec54fd527bda624144ce363b0746a2ebe293fac8645d88e750f8cafd9",
+  "count": 15,
+  "passed": 15,
+  "cases": [
+    {
+      "number": 1,
+      "name": "valid-revert",
+      "expected": "Acepta un arbol restaurado correcto.",
+      "passed": true
+    },
+    {
+      "number": 2,
+      "name": "fake-expected-tree",
+      "expected": "Rechaza un arbol esperado falso.",
+      "passed": true
+    },
+    {
+      "number": 3,
+      "name": "invalid-base-sha",
+      "expected": "Rechaza SHA base malformado.",
+      "passed": true
+    },
+    {
+      "number": 4,
+      "name": "invalid-target-sha",
+      "expected": "Rechaza SHA objetivo malformado.",
+      "passed": true
+    },
+    {
+      "number": 5,
+      "name": "missing-target-commit",
+      "expected": "Rechaza commit inexistente.",
+      "passed": true
+    },
+    {
+      "number": 6,
+      "name": "missing-repository",
+      "expected": "Rechaza una ruta que no es repositorio Git.",
+      "passed": true
+    },
+    {
+      "number": 7,
+      "name": "missing-verification-document",
+      "expected": "Rechaza documento inexistente.",
+      "passed": true
+    },
+    {
+      "number": 8,
+      "name": "empty-operation-id",
+      "expected": "Rechaza operation_id vacio.",
+      "passed": true
+    },
+    {
+      "number": 9,
+      "name": "empty-repository-name",
+      "expected": "Rechaza nombre de repositorio vacio.",
+      "passed": true
+    },
+    {
+      "number": 10,
+      "name": "deterministic-evidence",
+      "expected": "Produce el mismo evidence_hash.",
+      "passed": true
+    },
+    {
+      "number": 11,
+      "name": "dirty-repository-isolated",
+      "expected": "Un archivo no rastreado no altera el resultado.",
+      "passed": true
+    },
+    {
+      "number": 12,
+      "name": "root-commit-revert",
+      "expected": "Rechaza o trata explicitamente el commit raiz.",
+      "passed": true
+    },
+    {
+      "number": 13,
+      "name": "uppercase-tree-hash",
+      "expected": "Normaliza hash hexadecimal en mayusculas.",
+      "passed": true
+    },
+    {
+      "number": 14,
+      "name": "oversized-tree-hash",
+      "expected": "Rechaza longitud de hash invalida.",
+      "passed": true
+    },
+    {
+      "number": 15,
+      "name": "source-repository-unchanged",
+      "expected": "No modifica el checkout fuente.",
+      "passed": true
+    }
+  ]
+}
