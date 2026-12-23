@@ -1,0 +1,103 @@
+{
+  "campaign": "segunda-R652",
+  "version": "R652",
+  "scope": "reconstructed historical library controls, local synthetic fixture; publication uses sb",
+  "historical_branch": "prueba/github-workflow-causal",
+  "historical_commit": "012a123491c4a5f98e400505079d68ae9e82232c",
+  "binary_sha256": "9634cdbc32945f47d99f9a90cfac0e3c9c859b13b4a76bfa524f570db33bdbe7",
+  "harness_sha256": "a794ab1ec54fd527bda624144ce363b0746a2ebe293fac8645d88e750f8cafd9",
+  "count": 15,
+  "passed": 15,
+  "cases": [
+    {
+      "number": 1,
+      "name": "valid-workflow",
+      "expected": "Genera y audita un workflow valido.",
+      "passed": true
+    },
+    {
+      "number": 2,
+      "name": "missing-merge-group",
+      "expected": "Rechaza la ausencia de merge_group.",
+      "passed": true
+    },
+    {
+      "number": 3,
+      "name": "mutable-action",
+      "expected": "Rechaza referencias mutables.",
+      "passed": true
+    },
+    {
+      "number": 4,
+      "name": "short-action-sha",
+      "expected": "Rechaza un SHA incompleto.",
+      "passed": true
+    },
+    {
+      "number": 5,
+      "name": "pull-request-target",
+      "expected": "Rechaza pull_request_target.",
+      "passed": true
+    },
+    {
+      "number": 6,
+      "name": "excessive-permissions",
+      "expected": "Rechaza permisos excesivos.",
+      "passed": true
+    },
+    {
+      "number": 7,
+      "name": "empty-patch-path",
+      "expected": "Rechaza una ruta de parche vacia.",
+      "passed": true
+    },
+    {
+      "number": 8,
+      "name": "workflow-path-traversal",
+      "expected": "No permite escapar del repositorio.",
+      "passed": true
+    },
+    {
+      "number": 9,
+      "name": "absolute-workflow-path",
+      "expected": "Rechaza rutas absolutas.",
+      "passed": true
+    },
+    {
+      "number": 10,
+      "name": "duplicate-events-normalized",
+      "expected": "No duplica merge_group en el YAML.",
+      "passed": true
+    },
+    {
+      "number": 11,
+      "name": "deterministic-output",
+      "expected": "Dos entradas iguales producen los mismos hashes.",
+      "passed": true
+    },
+    {
+      "number": 12,
+      "name": "invalid-action-reference",
+      "expected": "Rechaza referencias con formato invalido.",
+      "passed": true
+    },
+    {
+      "number": 13,
+      "name": "empty-events",
+      "expected": "Rechaza una lista de eventos vacia.",
+      "passed": true
+    },
+    {
+      "number": 14,
+      "name": "unicode-patch-path",
+      "expected": "Mantiene una ruta Unicode segura.",
+      "passed": true
+    },
+    {
+      "number": 15,
+      "name": "idempotent-regeneration",
+      "expected": "Regenerar no altera el contenido.",
+      "passed": true
+    }
+  ]
+}
