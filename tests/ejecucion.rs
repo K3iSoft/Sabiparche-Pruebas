@@ -12,8 +12,5 @@ fn el_binario_se_ejecuta_y_muestra_el_mensaje() {
 
     let stdout = String::from_utf8(output.stdout).expect("la salida debe ser UTF-8");
 
-    assert_eq!(
-        stdout.trim(),
-        "Sabiparche: proyecto público de pruebas operativo"
-    );
+    assert_eq!(stdout.trim(), "Sabiparche: segunda campana R652 operativa");
 }
