@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "revision": "R657",
+  "native_platform": "Windows",
+  "source_count": 298,
+  "changed_sources_vs_R653": [
+    "src/instrumentation.rs",
+    "src/windows_gui.rs"
+  ],
+  "sb_sha256": "4b4ad602884c627cf3a5db17fb2c5477a585cba2bb5014426001b8a3107cd5aa",
+  "sb_bytes": 104328704,
+  "gui": {
+    "operations": [
+      {
+        "id": "ea542ba5-2bd8-4746-b3f5-ecf7024457ff",
+        "command": "preflight",
+        "exit": 0,
+        "evidence_hash": "161568cc61b2659e0c3fc893b8a5d4211af793465f9bdbcbb686ade1c4acd16c",
+        "secret_scan_passed": true,
+        "lfs_materialization_passed": true
+      },
+      {
+        "id": "ca4bdf46-3d85-43e4-9962-f76234e1a666",
+        "command": "preflight",
+        "exit": 0,
+        "evidence_hash": "be3fac40222de3ac7ea79c0d0a2d29fb96177ff43d029b416a36ade3cd3d5f1f",
+        "secret_scan_passed": true,
+        "lfs_materialization_passed": true
+      },
+      {
+        "id": "618fafff-f97c-4dcd-b164-1ea1850fc414",
+        "command": "publicar",
+        "exit": 70,
+        "error": [
+          "sb: no hay cambios autorizados para publicar"
+        ]
+      },
+      {
+        "id": "b5947ed5-7b24-4aa5-9381-92015e349398",
+        "command": "preflight",
+        "exit": 0,
+        "evidence_hash": "2c6c7812e2562cfe47a167af5b141be332b180ed90af6e614446652fb481d711",
+        "secret_scan_passed": true,
+        "lfs_materialization_passed": true
+      },
+      {
+        "id": "932a5c7b-fff1-4c04-ace4-1973deba65ba",
+        "command": "publicar",
+        "exit": 0,
+        "publication": {
+          "branch": "auditoria-real/segunda-R652/evidencias",
+          "check_run": null,
+          "commit": "c3cb27823d9f10d4665836e8bb844d2066497f9d",
+          "mode": "direct",
+          "operation_id": "f7a47e5e-2778-459b-82ae-00bb319c5005",
+          "pull_request": null,
+          "tree": "c6aaff8728b7b167f1c9b53a9ae6926043660e5f"
+        },
+        "remote_confirmed": true
+      },
+      {
+        "id": "a1eeda79-dfbc-4c0c-8287-a6a64e7b965d",
+        "command": "bootstrap",
+        "exit": 70,
+        "error": [
+          "sb: configuracion no valida: github bootstrap exige installation_id configurado porque el repositorio puede no existir todavía"
+        ]
+      },
+      {
+        "id": "1e437edb-f40c-4a9c-a38c-836d69e14d25",
+        "command": "bootstrap",
+        "exit": 0,
+        "head_commit": "c3cb27823d9f10d4665836e8bb844d2066497f9d",
+        "idempotent": true,
+        "repository_created": false,
+        "workspace_created": false,
+        "branches": [
+          {
+            "name": "prueba/segunda-R652/bootstrap",
+            "from": "auditoria-real/segunda-R652/evidencias",
+            "created": false,
+            "remote_commit": "e2fc0a5f04816cc3cf23c957497b48894999af6b"
+          }
+        ],
+        "evidence_hash": "ef7ea2e5902a5f8ddb79dc22708468d78b61c3154e2d794bc45c456b5966f77e"
+      },
+      {
+        "id": "51191fe7-654f-4e17-8956-68cca8a9209d",
+        "command": "bootstrap",
+        "exit": 0,
+        "head_commit": "c3cb27823d9f10d4665836e8bb844d2066497f9d",
+        "idempotent": true,
+        "repository_created": false,
+        "workspace_created": false,
+        "branches": [
+          {
+            "name": "prueba/segunda-R652/bootstrap",
+            "from": "auditoria-real/segunda-R652/evidencias",
+            "created": false,
+            "remote_commit": "e2fc0a5f04816cc3cf23c957497b48894999af6b"
+          }
+        ],
+        "evidence_hash": "75276913d4df1dc0f18e0f3678ed4f2c88363f728a7988c52c008e7d853fe1dc"
+      },
+      {
+        "id": "2552eb80-0204-41fd-9b70-27e8555a3549",
+        "command": "api-resume",
+        "exit": 0,
+        "response_sha256": "e98adf78b80db957b3caa2deeff300b8e5647d2418f20c32ed69808be181c7f7",
+        "check_reused": 159036140747
+      },
+      {
+        "id": "6ec06581-0aa1-4801-befd-d08f1180c4e6",
+        "command": "api-resume",
+        "exit": 0,
+        "response_sha256": "b71e34e3f21f34b8d12dd8520030f4c30a4d5762d993c69f8987a4b58c6161fe",
+        "check_reused": 159036140747
+      },
+      {
+        "id": "45f8047f-4009-463a-82ca-988ef39f38b1",
+        "command": "evidence-verify",
+        "exit": 0,
+        "bundle_hash": "5047e079e1854dcafef36447c2f436da5f7e0e123e4077988d057da2d270d8c9"
+      },
+      {
+        "id": "c995211e-87f2-4302-b3fa-bae6b0a62bc4",
+        "command": "evidence-verify",
+        "exit": 70,
+        "error": [
+          "sb: hash distinto en evidence.bundle_hash: esperado 5047e079e1854dcafef36447c2f436da5f7e0e123e4077988d057da2d270d8c9, observado 0047e079e1854dcafef36447c2f436da5f7e0e123e4077988d057da2d270d8c9"
+        ]
+      },
+      {
+        "id": "f5a6d84f-7be2-4d63-93ad-78e42677b73f",
+        "command": "lineage-reconcile",
+        "exit": 0,
+        "case": "r653-positive-input.json",
+        "input_sha256": "11c223f2004549bd6656d458ba34365cefc93ed7fc9355274c9003248352b233",
+        "same_prior_transitions": true,
+        "new_transition_hash_verified": "36eeaa54e2ec72baaad337708c02b9027d3601a8e3aeeb5048657b2f863d1232"
+      },
+      {
+        "id": "e58dc9a1-26aa-4091-bfab-5d5b183e2dd6",
+        "command": "lineage-reconcile",
+        "exit": 0,
+        "case": "r653-idempotent-input.json",
+        "input_sha256": "1a11ba16be1debde878054fb47997a8b207cd5b4bac4555e9b88d0d9d3d74292",
+        "same_as_original": true
+      },
+      {
+        "id": "007155ba-639d-4698-9ce1-79961dda6af0",
+        "command": "lineage-reconcile",
+        "exit": 70,
+        "case": "r653-wrong-patch-input.json",
+        "input_sha256": "07f573d09d61dbcb39da08fb8858a270ac9939b38cd186eac7c41b3d5b7fdff6",
+        "same_rejection_as_R653": true,
+        "error": [
+          "sb: hash distinto en final_identity.final_patch_hash: esperado 5d4708e48cc2d1dbe45dedbb461e6b45ed6ccd7650063290687dae117bfbe3a9, observado 0000000000000000000000000000000000000000000000000000000000000000"
+        ]
+      },
+      {
+        "id": "f1e854fd-a620-4fc4-bfd4-00cad1791c04",
+        "command": "lineage-reconcile",
+        "exit": 70,
+        "case": "r653-wrong-proof-input.json",
+        "input_sha256": "79923c84588073818b2a310b9d5815815b28d8417fa73adb5245004d4383dfd2",
+        "same_rejection_as_R653": true,
+        "error": [
+          "sb: evidencia insuficiente: la evidencia de equivalencia no coincide con la transición sellada"
+        ]
+      },
+      {
+        "id": "07f8496c-366b-473e-b1d4-366d49c4574e",
+        "command": "lineage-reconcile",
+        "exit": 70,
+        "case": "r653-wrong-history-input.json",
+        "input_sha256": "c2bcde3022e9a26cb52c7565ab13ccd2299c1cc5773dd08cc0ae3c7c020cd640",
+        "same_rejection_as_R653": true,
+        "error": [
+          "sb: evidencia insuficiente: una nueva identidad final exige evidencia de equivalencia conservada"
+        ]
+      },
+      {
+        "id": "cbf46a60-b3c0-4a96-9fc1-9da0262bbb07",
+        "command": "lineage-reconcile",
+        "exit": 70,
+        "case": "r653-wrong-summary-input.json",
+        "input_sha256": "8ce3641a44cc1092d997be5db84ca49170bee8c75114ab8047fbbd7faaa901ae",
+        "same_rejection_as_R653": true,
+        "error": [
+          "sb: evidencia insuficiente: la última identidad final sellada no coincide con el resumen actual"
+        ]
+      },
+      {
+        "id": "cbf5d92a-a640-472f-a94f-36489460c08f",
+        "command": "lineage-reconcile",
+        "exit": 70,
+        "case": "r653-missing-proof-input.json",
+        "input_sha256": "c3f02eed052f248d295dc252860bb6fd6e1f1ad32d75ad6472ef07cda19f0cd3",
+        "same_rejection_as_R653": true,
+        "error": [
+          "sb: evidencia insuficiente: una nueva identidad final exige evidencia de equivalencia conservada"
+        ]
+      },
+      {
+        "id": "20cba65c-927c-4f9c-89ff-5353f5d74191",
+        "command": "verify",
+        "exit": 0
+      },
+      {
+        "id": "42ce7b0c-5e54-4c75-9004-a8b195a4b59e",
+        "command": "apply",
+        "exit": 0
+      },
+      {
+        "id": "bc84d237-2cee-44a6-b9e6-d63311513888",
+        "command": "repair",
+        "exit": 0
+      },
+      {
+        "id": "0f3765b9-bbc6-4cec-823a-0f01e6341e57",
+        "command": "publicar",
+        "exit": 70,
+        "error": [
+          "sb: la publicacion fallo sin efecto remoto y fue revertida: la copia local y la rama remota no parten del mismo commit: local b287f0aa1e86fe00c28a060f3df86e50030c9401, remoto c3cb27823d9f10d4665836e8bb844d2066497f9d",
+          "rollback local verificado: true"
+        ]
+      },
+      {
+        "id": "270a6e8c-a5ef-4325-992e-e5e6143c5221",
+        "command": "publicar",
+        "exit": 0,
+        "publication": {
+          "branch": null,
+          "check_run": null,
+          "commit": null,
+          "mode": "local",
+          "operation_id": "4b9718c0-2eca-47f9-9119-02e83e89e75e",
+          "pull_request": null,
+          "tree": null
+        },
+        "remote_confirmed": false
+      },
+      {
+        "id": "5232f12c-5b03-47ef-b341-db8d25f99b81",
+        "command": "doctor",
+        "exit": 0,
+        "git_metadata_present": true
+      }
+    ],
+    "positive_exit_0": 16,
+    "nonzero_controls_and_fixture_retries": 9,
+    "preview": [
+      {
+        "archivos": 1,
+        "archivos_afectados": [
+          {
+            "bytes_diff": 76,
+            "ruta": "nota.txt",
+            "sha256_diff": "5cc4e6023e804f357b3978dc68257628344833ed44ee3f7443341300b101719b",
+            "truncado": false
+          }
+        ],
+        "diferencias_truncadas": 0,
+        "duracion_ms": 2,
+        "verificadores_ejecutados": false
+      }
+    ],
+    "guards": [
+      "sync sin comandos rechazado antes de lanzar motor"
+    ],
+    "label": "Sabigit",
+    "scopes": [
+      "Git local",
+      "GitHub"
+    ],
+    "repair_plan_source_unchanged": true,
+    "lineage_7_verified": true,
+    "api_resume_idempotent_except_credential_expiration": true,
+    "positive_sync_gui": "not run; validation commands must be entered and launched by user on Windows",
+    "audit_sha256_at_checkpoint": "3c6c47829093e63d1364d740b3c3dcf39fd4dd4c47c9ec623e12effa7ed21763"
+  },
+  "terminal": {
+    "directed": 119,
+    "historical": 75,
+    "sync": {
+      "after_repeat": "c3cb27823d9f10d4665836e8bb844d2066497f9d",
+      "status": null,
+      "positive_exit": 0,
+      "after_negative": "b287f0aa1e86fe00c28a060f3df86e50030c9401",
+      "standalone_trace_in_worktree": false,
+      "negative_exit": 70,
+      "after": "c3cb27823d9f10d4665836e8bb844d2066497f9d",
+      "before": "b287f0aa1e86fe00c28a060f3df86e50030c9401",
+      "repeat_exit": 0
+    },
+    "trace_locations": {
+      "repo_root": "clean",
+      "nested_path": "clean",
+      "linked_worktree": "clean"
+    }
+  },
+  "remote": {
+    "commit": "c3cb27823d9f10d4665836e8bb844d2066497f9d",
+    "pr28": {
+      "head": "909f22bd2616270f10eb9ddad8abf77030969eb9",
+      "merged": false,
+      "base": "e2fc0a5f04816cc3cf23c957497b48894999af6b",
+      "state": "open"
+    },
+    "checks": [
+      {
+        "conclusion": "success",
+        "status": "completed",
+        "id": 159100164036,
+        "name": "comprobar"
+      }
+    ]
+  },
+  "main": "665b22ff90daa11a163a8d99650a57a81a4de045",
+  "remote_published_control": "c3cb27823d9f10d4665836e8bb844d2066497f9d",
+  "linux_R657": "pending native build and graphical regression",
+  "SCAN": "not reopened",
+  "published_product_R653": "unchanged"
+}
