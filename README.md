@@ -129,5 +129,5 @@ El historial de ramas y commits permite seguir la parte remota de cada experimen
 
 <!-- SABIPARCHE-AUDITORIA:FIN -->
 
-R659_COORD_A: synthetic concurrent participant A.
+R659_CONFLICT_A: incompatible edit of same original line.
 R659_RACE_A synthetic simultaneous publication
