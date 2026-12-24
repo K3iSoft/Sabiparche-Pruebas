@@ -19,3 +19,4 @@ Contratos comprobados:
 - compilación y tests del proyecto;
 - journal local con evidencia.
 R659_COORD_B: synthetic concurrent participant B.
+R659_RACE_B synthetic simultaneous publication
