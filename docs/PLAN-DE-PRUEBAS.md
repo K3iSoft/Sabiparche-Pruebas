@@ -18,3 +18,4 @@ Contratos comprobados:
 - segunda ejecución idempotente;
 - compilación y tests del proyecto;
 - journal local con evidencia.
+R659_COORD_B: synthetic concurrent participant B.
