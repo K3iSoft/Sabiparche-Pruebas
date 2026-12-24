@@ -12,3 +12,7 @@ Las pruebas históricas de HTTP 429/5xx reales, ruleset real, merge_group y webh
 
 ## Cierre posterior de Linux nativo (R653)
 Mismas 298 fuentes, tres cambios de Sabigit. 119/119 regresiones fuera de SCAN, 75/75 históricos y 7/7 específicos de linaje en Linux (201/201). Windows también 201/201, total 402 controles locales R653. La publicación externa real se hizo desde Windows con la GitHub App instalada; en Linux se contrastó el linaje real recuperado y la misma lógica sin repetir las publicaciones. No se repitió SCAN. El binario R653 está publicado en el REPO autorizado de Windows y la custodia Linux; R652 se conserva. El bundle de evidencia publicado se recuperó desde GitHub con bytes idénticos y verificación positiva.
+
+### GUI nativa, contraste adicional R653/R654
+
+R653: 13 controles positivos/negativos acreditados por GUI Linux; la sincronizacion revelo ausencia del parametro obligatorio de validacion. R654 candidata: 18/18 controles Linux, incluidos 5 de sincronizacion real con la rama de evidencias, rollback y relectura. Las 298 fuentes se cotejaron en Linux y Windows, con una unica fuente GUI distinta. Windows GUI pendiente de contraste interactivo; no se declara cierre completo. R653 sigue publicada. No se repitio SCAN, no se integro PR28. Registro: GUI-R654.json.
