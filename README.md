@@ -132,3 +132,4 @@ El historial de ramas y commits permite seguir la parte remota de cada experimen
 R659_CONFLICT_A: incompatible edit of same original line.
 R659_RACE_A synthetic simultaneous publication
 GUI-R659-A control sintetico
+R660 Windows A simultaneous change
